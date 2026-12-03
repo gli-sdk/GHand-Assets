@@ -25,4 +25,4 @@ The release provides URDF, MJCF and USD robot models, along with corresponding m
 ## Using the Models
 URDF files can be loaded by common robotics tools such as ROS, RViz, Pinocchio, and other URDF-compatible parsers.
 
-Note: GHand 5 URDF and USD use linear approximations for the five passive joints, so their coupling has approximation error relative to the SDK kinematic model.
+Note: For GHand 5 and GHand Lite 1, linear fits in URDF and USD introduce some error in passive joint angles. MJCF models the coupling more accurately.

@@ -1,702 +1,349 @@
-<?xml version="1.0" encoding="utf-8"?>
-<robot
-  name="glite1-left">
-  <link
-    name="base_link">
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="glite1-left">
+  <link name="base_link">
     <inertial>
-      <origin
-        xyz="-0.0059581 -0.0022465 0.038099"
-        rpy="0 0 0" />
-      <mass
-        value="0.10333" />
-      <inertia
-        ixx="0.00010757"
-        ixy="-4.7127E-07"
-        ixz="6.3445E-06"
-        iyy="7.8149E-05"
-        iyz="3.1726E-07"
-        izz="3.6434E-05" />
+      <origin xyz="-0.0066193 -0.00059734 0.046968" rpy="0 0 0" />
+      <mass value="0.033921" />
+      <inertia ixx="4.6689E-05" ixy="-7.0202E-07" ixz="1.9058E-06" iyy="3.4958E-05" iyz="3.2939E-07" izz="1.6665E-05" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/base_link.STL" />
+        <mesh filename="../meshes/hands/visual/left/base_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 0.4 0 1" />
+      <material name="palm_orange">
+        <color rgba="1 0.5 0 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/base_link.STL" />
+        <mesh filename="../meshes/hands/visual/left/base_link.STL" />
       </geometry>
     </collision>
   </link>
-  <link
-    name="THUMB_TMC_AA_link">
+  <link name="THUMB_TMC_AA_link">
     <inertial>
-      <origin
-        xyz="0.0035105 -0.010768 -0.014524"
-        rpy="0 0 0" />
-      <mass
-        value="0.0012466" />
-      <inertia
-        ixx="2.4845E-08"
-        ixy="-8.7028E-09"
-        ixz="4.7186E-09"
-        iyy="4.8434E-08"
-        iyz="1.9854E-10"
-        izz="4.2146E-08" />
+      <origin xyz="0.010047 0.00076037 -0.00065167" rpy="0 0 0" />
+      <mass value="0.0021507" />
+      <inertia ixx="1.7295E-07" ixy="3.1337E-09" ixz="1.9028E-08" iyy="1.6444E-07" iyz="5.4059E-09" izz="1.6948E-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/THUMB_TMC_AA_link.STL" />
+        <mesh filename="../meshes/hands/visual/left/THUMB_TMC_AA_link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
+      <material name="palm_orange">
+        <color rgba="1 0.5 0 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/THUMB_TMC_AA_link.STL" />
+        <mesh filename="../meshes/hands/visual/left/THUMB_TMC_AA_link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="THUMB_TMC_AA"
-    type="revolute">
-    <origin
-      xyz="0.0027419 -0.015355 0.0407"
-      rpy="0 0 0" />
-    <parent
-      link="base_link" />
-    <child
-      link="THUMB_TMC_AA_link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.5708"
-      effort="0.2"
-      velocity="2.4" />
+  <joint name="THUMB_TMC_AA" type="revolute">
+    <origin xyz="0.011078 -0.021299 0.027599" rpy="-0.012172 -0.086416 -1.4307" />
+    <parent link="base_link" />
+    <child link="THUMB_TMC_AA_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.6232" effort="0.2" velocity="2.4" />
   </joint>
-  <link
-    name="THUMB_TMC_FE_Link">
+  <link name="THUMB_TMC_FE_Link">
     <inertial>
-      <origin
-        xyz="0.0096916 -0.00049003 -3.0865E-05"
-        rpy="0 0 0" />
-      <mass
-        value="0.021953" />
-      <inertia
-        ixx="2.0396E-06"
-        ixy="1.5788E-07"
-        ixz="1.5729E-10"
-        iyy="6.919E-06"
-        iyz="-2.1242E-09"
-        izz="6.7482E-06" />
+      <origin xyz="0.02490611843954 0.00189268705173 -4.4321e-05" rpy="0 0 0" />
+      <mass value="0.011496" />
+      <inertia ixx="8.00524379562e-07" ixy="8.409142189781e-08" ixz="5.495479591241e-09" iyy="2.762620262774e-06" iyz="-2.143458569343e-09" izz="2.209290651095e-06" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/THUMB_TMC_FE_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/THUMB_TMC_FE_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/THUMB_TMC_FE_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/THUMB_TMC_FE_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="THUMB_TMC_FE"
-    type="revolute">
-    <origin
-      xyz="0.0051244 -0.016734 -0.017602"
-      rpy="1.348 -0.34487 -1.1889" />
-    <parent
-      link="THUMB_TMC_AA_link" />
-    <child
-      link="THUMB_TMC_FE_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="0.8727"
-      effort="0.2"
-      velocity="2.4" />
+  <joint name="THUMB_TMC_FE" type="revolute">
+    <origin xyz="0.019419 0.00013295 -0.00024602" rpy="1.3881 -0.29791 0.054168" />
+    <parent link="THUMB_TMC_AA_link" />
+    <child link="THUMB_TMC_FE_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.016968448552" effort="0.2" velocity="2.4" />
   </joint>
-  <link
-    name="THUMB_MCP_Link">
+  <link name="THUMB_MCP_Link">
     <inertial>
-      <origin
-        xyz="0.012263 0.0025949 -2.0051E-08"
-        rpy="0 0 0" />
-      <mass
-        value="0.0052707" />
-      <inertia
-        ixx="2.2466E-07"
-        ixy="-1.8504E-08"
-        ixz="-2.05E-11"
-        iyy="3.7914E-07"
-        iyz="-1.7826E-11"
-        izz="3.1935E-07" />
+      <origin xyz="0.01255231513549 -0.001439570585913 -6.2923e-07" rpy="0 0 0" />
+      <mass value="0.009748" />
+      <inertia ixx="4.476153165208e-07" ixy="3.107376575252e-08" ixz="-1.028037367841e-10" iyy="7.019907418572e-07" iyz="2.056246746563e-11" izz="6.754437291376e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/THUMB_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/THUMB_MCP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0 0 0 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/THUMB_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/THUMB_MCP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="THUMB_MCP"
-    type="revolute">
-    <origin
-      xyz="0.0555 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="THUMB_TMC_FE_Link" />
-    <child
-      link="THUMB_MCP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="0.9563"
-      effort="0.16"
-      velocity="2.4" />
-    <mimic
-      joint="THUMB_TMC_FE"
-      multiplier="1.1"
-      offset="0" />
+  <joint name="THUMB_MCP" type="revolute">
+    <origin xyz="0.048525 0 0" rpy="0 0 0" />
+    <parent link="THUMB_TMC_FE_Link" />
+    <child link="THUMB_MCP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.047197551197" effort="0.2" velocity="2.4" />
+    <mimic joint="THUMB_TMC_FE" multiplier="1.029724720258" offset="0" />
   </joint>
-  <link
-    name="FF_MCP_Link">
+  <link name="FF_MCP_Link">
     <inertial>
-      <origin
-        xyz="0.016994 -0.0020693 3.0166E-06"
-        rpy="0 0 0" />
-      <mass
-        value="0.0048788" />
-      <inertia
-        ixx="2.3552E-07"
-        ixy="-1.2544E-08"
-        ixz="-2.4277E-10"
-        iyy="6.8665E-07"
-        iyz="-3.107E-11"
-        izz="6.4138E-07" />
+      <origin xyz="0.016224 -0.0018552 4.9818e-06" rpy="0 0 0" />
+      <mass value="0.005936" />
+      <inertia ixx="2.126883292854e-07" ixy="-3.637847373131e-08" ixz="-5.595304103285e-10" iyy="5.240516425924e-07" iyz="-4.967244279688e-11" izz="5.460131407388e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/FF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/FF_MCP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/FF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/FF_MCP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="FF_MCP"
-    type="revolute">
-    <origin
-      xyz="-0.0061775 -0.027065 0.08605"
-      rpy="0.6048 -1.5006 -2.0893" />
-    <parent
-      link="base_link" />
-    <child
-      link="FF_MCP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.789"
-      effort="0.2"
-      velocity="2.4" />
+  <joint name="FF_MCP" type="revolute">
+    <origin xyz="-0.0061776 -0.027065 0.08805" rpy="0.78177 -1.4894 -2.2668" />
+    <parent link="base_link" />
+    <child link="FF_MCP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.806904468005" effort="0.2" velocity="2.4" />
   </joint>
-  <link
-    name="FF_IP_Link">
+  <link name="FF_IP_Link">
     <inertial>
-      <origin
-        xyz="0.014502 0.0028707 5.7694E-09"
-        rpy="0 0 0" />
-      <mass
-        value="0.0042877" />
-      <inertia
-        ixx="1.3646E-07"
-        ixy="-1.2634E-07"
-        ixz="3.4644E-11"
-        iyy="3.5763E-07"
-        iyz="1.1288E-11"
-        izz="4.0687E-07" />
+      <origin xyz="0.013024 0.0014448 -3.5554e-07" rpy="0 0 0" />
+      <mass value="0.007083" />
+      <inertia ixx="2.770508246289e-07" ixy="-2.864111557491e-07" ixz="2.498384699962e-11" iyy="7.47613390705e-07" iyz="1.412840891022e-11" izz="8.96120660126e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/FF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/FF_IP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0 0 0 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/FF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/FF_IP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="FF_IP"
-    type="revolute">
-    <origin
-      xyz="0.0338 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="FF_MCP_Link" />
-    <child
-      link="FF_IP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.3794"
-      effort="0.16"
-      velocity="2.4" />
-    <mimic
-      joint="FF_MCP"
-      multiplier="0.7721"
-      offset="0" />
+  <joint name="FF_IP" type="revolute">
+    <origin xyz="0.0338 0 0" rpy="0 0 0" />
+    <parent link="FF_MCP_Link" />
+    <child link="FF_IP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.412110991204" effort="0.16" velocity="2.4" />
+    <mimic joint="FF_MCP" multiplier="0.7815083842052" offset="0" />
   </joint>
-  <link
-    name="MF_MCP_Link">
+  <link name="MF_MCP_Link">
     <inertial>
-      <origin
-        xyz="0.016995 -0.0020692 2.8772E-06"
-        rpy="0 0 0" />
-      <mass
-        value="0.0048788" />
-      <inertia
-        ixx="2.3552E-07"
-        ixy="-1.2543E-08"
-        ixz="-2.4279E-10"
-        iyy="6.8668E-07"
-        iyz="-3.3988E-11"
-        izz="6.414E-07" />
+      <origin xyz="0.016224 -0.0018552 4.947e-06" rpy="0 0 0" />
+      <mass value="0.005936" />
+      <inertia ixx="2.126883292854e-07" ixy="-3.637738974818e-08" ixz="-5.594328518471e-10" iyy="5.240516425924e-07" iyz="-5.186859261153e-11" izz="5.460131407388e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/MF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/MF_MCP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/MF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/MF_MCP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="MF_MCP"
-    type="revolute">
-    <origin
-      xyz="-0.0069842 -0.0083554 0.090606"
-      rpy="-1.5704 -1.5533 -0.00055" />
-    <parent
-      link="base_link" />
-    <child
-      link="MF_MCP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.789"
-      effort="0.2"
-      velocity="2.4" />
+  <joint name="MF_MCP" type="revolute">
+    <origin xyz="-0.0069844 -0.0083554 0.092606" rpy="-0.87484 -1.5708 -0.69609" />
+    <parent link="base_link" />
+    <child link="MF_MCP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.839419951969" effort="0.2" velocity="2.4" />
   </joint>
-  <link
-    name="MF_IP_Link">
+  <link name="MF_IP_Link">
     <inertial>
-      <origin
-        xyz="0.016937 0.0024934 3.8363E-06"
-        rpy="0 0 0" />
-      <mass
-        value="0.0048125" />
-      <inertia
-        ixx="1.5428E-07"
-        ixy="-1.5822E-07"
-        ixz="6.4511E-11"
-        iyy="5.2033E-07"
-        iyz="3.3226E-11"
-        izz="5.7391E-07" />
+      <origin xyz="0.015134 0.0012248 -3.0071e-07" rpy="0 0 0" />
+      <mass value="0.008759" />
+      <inertia ixx="3.424378348664e-07" ixy="-3.957230622641e-07" ixz="2.88719263752e-11" iyy="1.175661503646e-06" iyz="1.394227234581e-11" izz="1.357216471213e-06" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/MF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/MF_IP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0 0 0 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/MF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/MF_IP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="MF_IP"
-    type="revolute">
-    <origin
-      xyz="0.0338 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="MF_MCP_Link" />
-    <child
-      link="MF_IP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.3794"
-      effort="0.16"
-      velocity="2.4" />
-    <mimic
-      joint="MF_MCP"
-      multiplier="0.7721"
-      offset="0" />
+  <joint name="MF_IP" type="revolute">
+    <origin xyz="0.0338 0 0" rpy="0 0 0" />
+    <parent link="MF_MCP_Link" />
+    <child link="MF_IP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.379578053946" effort="0.16" velocity="2.4" />
+    <mimic joint="MF_MCP" multiplier="0.7500071163572" offset="0" />
   </joint>
-  <link
-    name="RF_MCP_Link">
+  <link name="RF_MCP_Link">
     <inertial>
-      <origin
-        xyz="0.016995 -0.0020692 2.7501E-06"
-        rpy="0 0 0" />
-      <mass
-        value="0.0048788" />
-      <inertia
-        ixx="2.3552E-07"
-        ixy="-1.2542E-08"
-        ixz="-2.4218E-10"
-        iyy="6.8667E-07"
-        iyz="-3.7693E-11"
-        izz="6.4139E-07" />
+      <origin xyz="0.016224 -0.0018552 4.9085e-06" rpy="0 0 0" />
+      <mass value="0.005936" />
+      <inertia ixx="2.126883292854e-07" ixy="-3.637630576505e-08" ixz="-5.589775789339e-10" iyy="5.240516425924e-07" iyz="-5.445280838553e-11" izz="5.460023009076e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/RF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/RF_MCP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/RF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/RF_MCP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="RF_MCP"
-    type="revolute">
-    <origin
-      xyz="-0.0058769 0.010661 0.088033"
-      rpy="-2.9459 -1.4997 1.322" />
-    <parent
-      link="base_link" />
-    <child
-      link="RF_MCP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.789"
-      effort="0.2"
-      velocity="2.4" />
+  <joint name="RF_MCP" type="revolute">
+    <origin xyz="-0.005877 0.010661 0.090033" rpy="3.09 -1.501 1.5698" />
+    <parent link="base_link" />
+    <child link="RF_MCP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.806904468005" effort="0.2" velocity="2.4" />
   </joint>
-  <link
-    name="RF_IP_Link">
+  <link name="RF_IP_Link">
     <inertial>
-      <origin
-        xyz="0.014502 0.0028707 -1.1284E-08"
-        rpy="0 0 0" />
-      <mass
-        value="0.0042877" />
-      <inertia
-        ixx="1.3646E-07"
-        ixy="-1.2634E-07"
-        ixz="3.468E-11"
-        iyy="3.5763E-07"
-        iyz="1.0926E-11"
-        izz="4.0687E-07" />
+      <origin xyz="0.013024 0.0014448 -3.828e-07" rpy="0 0 0" />
+      <mass value="0.007083" />
+      <inertia ixx="2.770508246289e-07" ixy="-2.864111557491e-07" ixz="2.529386116632e-11" iyy="7.47613390705e-07" iyz="1.459298086438e-11" izz="8.96120660126e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/RF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/RF_IP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0 0 0 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/RF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/RF_IP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="RF_IP"
-    type="revolute">
-    <origin
-      xyz="0.0338 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="RF_MCP_Link" />
-    <child
-      link="RF_IP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.3794"
-      effort="0.16"
-      velocity="2.4" />
-    <mimic
-      joint="RF_MCP"
-      multiplier="0.7721"
-      offset="0" />
+  <joint name="RF_IP" type="revolute">
+    <origin xyz="0.0338 0 0" rpy="0 0 0" />
+    <parent link="RF_MCP_Link" />
+    <child link="RF_IP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.412110991204" effort="0.16" velocity="2.4" />
+    <mimic joint="RF_MCP" multiplier="0.7815083842052" offset="0" />
   </joint>
-  <link
-    name="LF_MCP_Link">
+  <link name="LF_MCP_Link">
     <inertial>
-      <origin
-        xyz="0.014735 -0.0022226 -1.307E-05"
-        rpy="0 0 0" />
-      <mass
-        value="0.0045558" />
-      <inertia
-        ixx="2.1792E-07"
-        ixy="-7.2916E-09"
-        ixz="8.1346E-10"
-        iyy="4.9298E-07"
-        iyz="1.2119E-10"
-        izz="4.4423E-07" />
+      <origin xyz="0.01383050418564 -0.002603283505675 6.472782440803e-06" rpy="0 0 0" />
+      <mass value="0.005267" />
+      <inertia ixx="1.988548136201e-07" ixy="-2.51378780336e-08" ixz="-4.989583151097e-10" iyy="3.709837606844e-07" iyz="-7.112558769921e-11" izz="3.800548616671e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/LF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/LF_MCP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/LF_MCP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/LF_MCP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="LF_MCP"
-    type="revolute">
-    <origin
-      xyz="-0.0038799 0.029218 0.08175"
-      rpy="2.8908 -1.4151 1.7367" />
-    <parent
-      link="base_link" />
-    <child
-      link="LF_MCP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.8151"
-      effort="0.2"
-      velocity="2.4" />
+  <joint name="LF_MCP" type="revolute">
+    <origin xyz="-0.0038785 0.029213 0.08372" rpy="2.7864 -1.4099 1.8425" />
+    <parent link="base_link" />
+    <child link="LF_MCP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.850328259794" effort="0.2" velocity="2.4" />
   </joint>
-  <link
-    name="LF_IP_Link">
+  <link name="LF_IP_Link">
     <inertial>
-      <origin
-        xyz="0.014357 0.0012266 -5.8784E-08"
-        rpy="0 0 0" />
-      <mass
-        value="0.0041612" />
-      <inertia
-        ixx="1.24E-07"
-        ixy="-1.1505E-07"
-        ixz="3.6219E-11"
-        iyy="3.8754E-07"
-        iyz="6.991E-12"
-        izz="4.2284E-07" />
+      <origin xyz="0.01297488660475 0.001981129678721 -3.8702e-07" rpy="0 0 0" />
+      <mass value="0.007408" />
+      <inertia ixx="2.880745316123e-07" ixy="-2.981837434077e-07" ixz="2.679169153106e-11" iyy="8.078856415834e-07" iyz="1.423741864522e-11" izz="9.610440007387e-07" />
     </inertial>
     <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/LF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/LF_IP_Link.STL" />
       </geometry>
-      <material
-        name="">
-        <color
-          rgba="0 0 0 1" />
+      <material name="finger_gray">
+        <color rgba="0.7 0.7 0.7 1" />
       </material>
     </visual>
     <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh
-          filename="ghand_lite1_system/meshes/hands/visual/left/LF_IP_Link.STL" />
+        <mesh filename="../meshes/hands/visual/left/LF_IP_Link.STL" />
       </geometry>
     </collision>
   </link>
-  <joint
-    name="LF_IP"
-    type="revolute">
-    <origin
-      xyz="0.0285 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="LF_MCP_Link" />
-    <child
-      link="LF_IP_Link" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      lower="0"
-      upper="1.4014"
-      effort="0.16"
-      velocity="2.4" />
-    <mimic
-      joint="LF_MCP"
-      multiplier="0.772"
-      offset="0" />
+  <joint name="LF_IP" type="revolute">
+    <origin xyz="0.0285 0 0" rpy="0 0 0" />
+    <parent link="LF_MCP_Link" />
+    <child link="LF_IP_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.434486112214" effort="0.16" velocity="2.4" />
+    <mimic joint="LF_MCP" multiplier="0.7752603380622" offset="0" />
   </joint>
 </robot>
