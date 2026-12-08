@@ -25,4 +25,4 @@
 
 URDF 文件可由 ROS、RViz、Pinocchio 及其他兼容 URDF 的解析器加载。
 
-注：GHand 5 的 URDF 和 USD 对五个从动关节采用线性近似，与 SDK 运动学模型相比存在误差。
+注：GHand 5 和 GHand Lite 1 的 URDF 和 USD 模型采用线性拟合，从动关节角度存在一定误差。MJCF 模型能更准确地描述关节联动。
