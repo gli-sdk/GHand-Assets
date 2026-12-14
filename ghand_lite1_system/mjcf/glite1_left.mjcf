@@ -37,18 +37,19 @@
       <freejoint name="floating_base" />
       <geom name="base_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="base_link.STL" class="collision" />
       <geom name="base_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="palm_orange" type="mesh" mesh="base_link.STL" class="visual" />
-      <body name="THUMB_TMC_AA_link" pos="0.011078 -0.021299 0.027599" quat="0.7539728139191 -0.03291977750186 -0.0286174547793 -0.6554558149884">
-        <joint name="THUMB_TMC_AA" type="hinge" ref="0.0" class="motor" range="0 1.6232" axis="0 0 1" />
+      <!-- Start at the 10 degree lower limit. The body rotation includes ref to preserve the URDF zero pose. -->
+      <body name="THUMB_TMC_AA_link" pos="0.011078 -0.021299 0.027599" quat="0.808230458125107 -0.035288683336550 -0.025639409064757 -0.587248547116187">
+        <joint name="THUMB_TMC_AA" type="hinge" ref="0.174532925199433" class="motor" range="0.174532925199433 1.745329251994330" axis="0 0 1" />
         <inertial pos="0.010047 0.00076037 -0.00065167" mass="0.0021507" fullinertia="1.7295E-07 1.6444E-07 1.6948E-07 3.1337E-09 1.9028E-08 5.4059E-09" />
         <geom name="THUMB_TMC_AA_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="THUMB_TMC_AA_link.STL" class="collision" />
         <geom name="THUMB_TMC_AA_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="palm_orange" type="mesh" mesh="THUMB_TMC_AA_link.STL" class="visual" />
         <body name="THUMB_TMC_FE_Link" pos="0.019419 0.00013295 -0.00024602" quat="0.7573006018137 0.635429585131 -0.0969007450518 0.1154785107337">
-          <joint name="THUMB_TMC_FE" type="hinge" ref="0.0" class="motor" range="0 1.016968448552" axis="0 0 1" />
+          <joint name="THUMB_TMC_FE" type="hinge" ref="0.0" class="motor" range="0 0.959931088596881" axis="0 0 1" />
           <inertial pos="0.02490611843954 0.00189268705173 -4.4321e-05" mass="0.011496" fullinertia="8.00524379562e-07 2.762620262774e-06 2.209290651095e-06 8.409142189781e-08 5.495479591241e-09 -2.143458569343e-09" />
           <geom name="THUMB_TMC_FE_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="THUMB_TMC_FE_Link.STL" class="collision" />
           <geom name="THUMB_TMC_FE_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="THUMB_TMC_FE_Link.STL" class="visual" />
           <body name="THUMB_MCP_Link" pos="0.048525 0 0" quat="1 0 0 0">
-            <joint name="THUMB_MCP" type="hinge" ref="0.0" class="motor" range="0 1.047197551197" axis="0 0 1" />
+            <joint name="THUMB_MCP" type="hinge" ref="0.0" class="motor" range="0 1.012290966156711" axis="0 0 1" />
             <inertial pos="0.01255231513549 -0.001439570585913 -6.2923e-07" mass="0.009748" fullinertia="4.476153165208e-07 7.019907418572e-07 6.754437291376e-07 3.107376575252e-08 -1.028037367841e-10 2.056246746563e-11" />
             <geom name="THUMB_MCP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="THUMB_MCP_Link.STL" class="collision" />
             <geom name="THUMB_MCP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="THUMB_MCP_Link.STL" class="visual" />
@@ -56,48 +57,48 @@
         </body>
       </body>
       <body name="FF_MCP_Link" pos="-0.0061776 -0.027065 0.08805" quat="0.5218815915054 -0.4489705303749 -0.5192062942473 -0.5064483106069">
-        <joint name="FF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.806904468005" axis="0 0 1" />
+        <joint name="FF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.745329251994330" axis="0 0 1" />
         <inertial pos="0.016224 -0.0018552 4.9818e-06" mass="0.005936" fullinertia="2.126883292854e-07 5.240516425924e-07 5.460131407388e-07 -3.637847373131e-08 -5.595304103285e-10 -4.967244279688e-11" />
         <geom name="FF_MCP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="FF_MCP_Link.STL" class="collision" />
         <geom name="FF_MCP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="FF_MCP_Link.STL" class="visual" />
         <body name="FF_IP_Link" pos="0.0338 0 0" quat="1 0 0 0">
-          <joint name="FF_IP" type="hinge" ref="0.0" class="motor" range="0 1.412110991204" axis="0 0 1" />
+          <joint name="FF_IP" type="hinge" ref="0.0" class="motor" range="0 1.326450231515690" axis="0 0 1" />
           <inertial pos="0.013024 0.0014448 -3.5554e-07" mass="0.007083" fullinertia="2.770508246289e-07 7.47613390705e-07 8.96120660126e-07 -2.864111557491e-07 2.498384699962e-11 1.412840891022e-11" />
           <geom name="FF_IP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="FF_IP_Link.STL" class="collision" />
           <geom name="FF_IP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="FF_IP_Link.STL" class="visual" />
         </body>
       </body>
       <body name="MF_MCP_Link" pos="-0.0069844 -0.0083554 0.092606" quat="0.4999652870904 -0.5000333012691 -0.4999678740719 -0.5000335330982">
-        <joint name="MF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.839419951969" axis="0 0 1" />
+        <joint name="MF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.745329251994330" axis="0 0 1" />
         <inertial pos="0.016224 -0.0018552 4.947e-06" mass="0.005936" fullinertia="2.126883292854e-07 5.240516425924e-07 5.460131407388e-07 -3.637738974818e-08 -5.594328518471e-10 -5.186859261153e-11" />
         <geom name="MF_MCP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="MF_MCP_Link.STL" class="collision" />
         <geom name="MF_MCP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="MF_MCP_Link.STL" class="visual" />
         <body name="MF_IP_Link" pos="0.0338 0 0" quat="1 0 0 0">
-          <joint name="MF_IP" type="hinge" ref="0.0" class="motor" range="0 1.379578053946" axis="0 0 1" />
+          <joint name="MF_IP" type="hinge" ref="0.0" class="motor" range="0 1.326450231515690" axis="0 0 1" />
           <inertial pos="0.015134 0.0012248 -3.0071e-07" mass="0.008759" fullinertia="3.424378348664e-07 1.175661503646e-06 1.357216471213e-06 -3.957230622641e-07 2.88719263752e-11 1.394227234581e-11" />
           <geom name="MF_IP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="MF_IP_Link.STL" class="collision" />
           <geom name="MF_IP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="MF_IP_Link.STL" class="visual" />
         </body>
       </body>
       <body name="RF_MCP_Link" pos="-0.005877 0.010661 0.090033" quat="-0.4685038487102 0.5296592163737 0.5042663504988 0.4956618867824">
-        <joint name="RF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.806904468005" axis="0 0 1" />
+        <joint name="RF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.745329251994330" axis="0 0 1" />
         <inertial pos="0.016224 -0.0018552 4.9085e-06" mass="0.005936" fullinertia="2.126883292854e-07 5.240516425924e-07 5.460023009076e-07 -3.637630576505e-08 -5.589775789339e-10 -5.445280838553e-11" />
         <geom name="RF_MCP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="RF_MCP_Link.STL" class="collision" />
         <geom name="RF_MCP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="RF_MCP_Link.STL" class="visual" />
         <body name="RF_IP_Link" pos="0.0338 0 0" quat="1 0 0 0">
-          <joint name="RF_IP" type="hinge" ref="0.0" class="motor" range="0 1.412110991204" axis="0 0 1" />
+          <joint name="RF_IP" type="hinge" ref="0.0" class="motor" range="0 1.326450231515690" axis="0 0 1" />
           <inertial pos="0.013024 0.0014448 -3.828e-07" mass="0.007083" fullinertia="2.770508246289e-07 7.47613390705e-07 8.96120660126e-07 -2.864111557491e-07 2.529386116632e-11 1.459298086438e-11" />
           <geom name="RF_IP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="RF_IP_Link.STL" class="collision" />
           <geom name="RF_IP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="RF_IP_Link.STL" class="visual" />
         </body>
       </body>
       <body name="LF_MCP_Link" pos="-0.0038785 0.029213 0.08372" quat="-0.4265377308307 0.5445810147039 0.5277623073213 0.4929138155629">
-        <joint name="LF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.850328259794" axis="0 0 1" />
+        <joint name="LF_MCP" type="hinge" ref="0.0" class="motor" range="0 1.745329251994330" axis="0 0 1" />
         <inertial pos="0.01383050418564 -0.002603283505675 6.472782440803e-06" mass="0.005267" fullinertia="1.988548136201e-07 3.709837606844e-07 3.800548616671e-07 -2.51378780336e-08 -4.989583151097e-10 -7.112558769921e-11" />
         <geom name="LF_MCP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="LF_MCP_Link.STL" class="collision" />
         <geom name="LF_MCP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="LF_MCP_Link.STL" class="visual" />
         <body name="LF_IP_Link" pos="0.0285 0 0" quat="1 0 0 0">
-          <joint name="LF_IP" type="hinge" ref="0.0" class="motor" range="0 1.434486112214" axis="0 0 1" />
+          <joint name="LF_IP" type="hinge" ref="0.0" class="motor" range="0 1.291543646475804" axis="0 0 1" />
           <inertial pos="0.01297488660475 0.001981129678721 -3.8702e-07" mass="0.007408" fullinertia="2.880745316123e-07 8.078856415834e-07 9.610440007387e-07 -2.981837434077e-07 2.679169153106e-11 1.423741864522e-11" />
           <geom name="LF_IP_Link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="LF_IP_Link.STL" class="collision" />
           <geom name="LF_IP_Link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="finger_gray" type="mesh" mesh="LF_IP_Link.STL" class="visual" />
@@ -137,10 +138,10 @@
     <velocimeter name="base_link_site_vel" site="base_link_site" />
   </sensor>
   <equality>
-    <joint joint1="THUMB_MCP" joint2="THUMB_TMC_FE" polycoef="0 0.8680066367551 0.166216648465 0.1199502961363 -0.124907609118" />
-    <joint joint1="FF_IP" joint2="FF_MCP" polycoef="0 0.08950018554039 0.5660632623307 -0.2499124170398 0.08223352950856" />
-    <joint joint1="MF_IP" joint2="MF_MCP" polycoef="0 0.1041588128606 0.6434051628729 -0.2690057594527 0.05985714418145" />
-    <joint joint1="RF_IP" joint2="RF_MCP" polycoef="0 0.08950018554039 0.5660632623307 -0.2499124170398 0.08223352950856" />
-    <joint joint1="LF_IP" joint2="LF_MCP" polycoef="0 0 0.6802049541829 -0.3504717463537 0.1131134332715" />
+    <joint joint1="THUMB_MCP" joint2="THUMB_TMC_FE" polycoef="0 0.822419911501267 0.176154495622387 0.188674053850971 -0.144717968147283" />
+    <joint joint1="FF_IP" joint2="FF_MCP" polycoef="0 0.10530065173 0.5247329929373 -0.2103367608519 0.06939200701795" />
+    <joint joint1="MF_IP" joint2="MF_MCP" polycoef="0 0.10639031924 0.52117804297991 -0.20670572947236 0.06828695019798" />
+    <joint joint1="RF_IP" joint2="RF_MCP" polycoef="0 0.10605897244 0.52217446925193 -0.20757582645232 0.06848706442997" />
+    <joint joint1="LF_IP" joint2="LF_MCP" polycoef="0 0.07660109029 0.51514200696667 -0.20971876855149 0.07439934928524" />
   </equality>
 </mujoco>

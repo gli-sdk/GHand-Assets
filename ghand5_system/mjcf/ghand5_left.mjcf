@@ -101,7 +101,7 @@
         </body>
       </body>
       <body name="FF_MCP_AA_link" pos="-0.0285659529216511 0.0135527163734262 0.095927444876198" quat="0.7071067811865464 0.7071067811865488 0.0 0.0">
-        <joint name="FF_MCP_AA" type="hinge" ref="0.0" class="motor" range="-0.174532925199433 0.174532925199433" axis="0 0 1" />
+        <joint name="FF_MCP_AA" type="hinge" ref="0.0" class="motor" range="-0.139626340159546 0.139626340159546" axis="0 0 1" />
         <inertial pos="1.64802341051651E-07 -0.000374610587386776 0.00649307156393637" quat="1.0 0.0 0.0 0.0" mass="0.0025883837088615" diaginertia="3.84640393651395e-08 5.98300763631494e-08 3.65467558498812e-08" />
         <geom name="FF_MCP_AA_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="FF_MCP_AA_link.STL" class="collision" />
         <geom name="FF_MCP_AA_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="urdf_material" type="mesh" mesh="FF_MCP_AA_link.STL" class="visual" />
@@ -129,8 +129,9 @@
         <inertial pos="-0.00286579189438619 8.16719878157721E-05 0.00727706099128318" quat="1.0 0.0 0.0 0.0" mass="0.0504417355174311" diaginertia="1.02739038545826e-05 5.32993653042683e-06 1.34948653995552e-05" />
         <geom name="Thumb_TMC_PS_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="Thumb_TMC_PS_link.STL" class="collision" />
         <geom name="Thumb_TMC_PS_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="urdf_material" type="mesh" mesh="Thumb_TMC_PS_link.STL" class="visual" />
-        <body name="Thumb_TMC_AA_link" pos="0.00380943610202206 0.0075993518562691 0.0089000000000029" quat="0.4998008786730156 0.49980087867301215 -0.5001990420599434 0.5001990420599401">
-          <joint name="Thumb_TMC_AA" type="hinge" ref="0.0" class="motor" range="0.349065850398866 1.5707963267949" axis="0 0 1" />
+        <!-- Include the 20 degree reference in the body rotation to preserve the URDF zero pose. -->
+        <body name="Thumb_TMC_AA_link" pos="0.00380943610202206 0.0075993518562691 0.0089000000000029" quat="0.4053491281550468 0.4053491281550429 -0.5793894064478109 0.5793894064478083">
+          <joint name="Thumb_TMC_AA" type="hinge" ref="0.349065850398866" class="motor" range="0.349065850398866 1.5707963267949" axis="0 0 1" />
           <inertial pos="-0.000429258163308389 -0.00819858219889382 -0.0018889705084159" quat="1.0 0.0 0.0 0.0" mass="0.00783292428265176" diaginertia="2.20337014525965e-07 1.92376202737048e-07 3.71557089991939e-07" />
           <geom name="Thumb_TMC_AA_link_collision" pos="0 0 0" quat="1.0 0.0 0.0 0.0" type="mesh" mesh="Thumb_TMC_AA_link.STL" class="collision" />
           <geom name="Thumb_TMC_AA_link_visual" pos="0 0 0" quat="1.0 0.0 0.0 0.0" material="urdf_material" type="mesh" mesh="Thumb_TMC_AA_link.STL" class="visual" />
@@ -161,9 +162,9 @@
   </worldbody>
 
   <equality>
-    <joint joint1="LF_DIP" joint2="LF_PIP" polycoef="0 0.657759641738 0.0970360891598 0.13178482715 -0.081141651254" />
+    <joint joint1="LF_DIP" joint2="LF_PIP" polycoef="0 0.43941370103458 0.75251474609635 -0.5347175626522 0.14029705744445" />
     <joint joint1="RF_DIP" joint2="RF_PIP" polycoef="0 0.674285131665 0.057118800564 0.133031319042 -0.0767066618593" />
-    <joint joint1="MF_DIP" joint2="MF_PIP" polycoef="0 0.674285131665 0.057118800564 0.133031319042 -0.0767066618593" />
+    <joint joint1="MF_DIP" joint2="MF_PIP" polycoef="0 0.83590607395214 -0.30464428350571 0.44329196791419 -0.16485147860385" />
     <joint joint1="FF_DIP" joint2="FF_PIP" polycoef="0 0.669239486219 0.0816323656696 0.0999189096934 -0.063436130925" />
     <joint joint1="Thumb_IP" joint2="Thumb_MCP" polycoef="0 1.20210774174 -0.170198275022 0.277768864572 -0.188585562841" />
   </equality>

@@ -49,7 +49,7 @@
     <parent link="base_link" />
     <child link="THUMB_TMC_AA_link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.6232" effort="0.2" velocity="2.4" />
+    <limit lower="0.174532925199433" upper="1.745329251994330" effort="0.2" velocity="2.4" />
   </joint>
   <link name="THUMB_TMC_FE_Link">
     <inertial>
@@ -78,7 +78,7 @@
     <parent link="THUMB_TMC_AA_link" />
     <child link="THUMB_TMC_FE_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.016968448552" effort="0.2" velocity="2.4" />
+    <limit lower="0" upper="0.959931088596881" effort="0.2" velocity="2.4" />
   </joint>
   <link name="THUMB_MCP_Link">
     <inertial>
@@ -107,8 +107,8 @@
     <parent link="THUMB_TMC_FE_Link" />
     <child link="THUMB_MCP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.047197551197" effort="0.2" velocity="2.4" />
-    <mimic joint="THUMB_TMC_FE" multiplier="1.029724720258" offset="0" />
+    <limit lower="0" upper="1.012290966156711" effort="0.2" velocity="2.4" />
+    <mimic joint="THUMB_TMC_FE" multiplier="1.001247" offset="0" />
   </joint>
   <link name="FF_MCP_Link">
     <inertial>
@@ -137,7 +137,7 @@
     <parent link="base_link" />
     <child link="FF_MCP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.806904468005" effort="0.2" velocity="2.4" />
+    <limit lower="0" upper="1.745329251994330" effort="0.2" velocity="2.4" />
   </joint>
   <link name="FF_IP_Link">
     <inertial>
@@ -166,8 +166,8 @@
     <parent link="FF_MCP_Link" />
     <child link="FF_IP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.412110991204" effort="0.16" velocity="2.4" />
-    <mimic joint="FF_MCP" multiplier="0.7815083842052" offset="0" />
+    <limit lower="0" upper="1.326450231515690" effort="0.16" velocity="2.4" />
+    <mimic joint="FF_MCP" multiplier="0.648" offset="0" />
   </joint>
   <link name="MF_MCP_Link">
     <inertial>
@@ -196,7 +196,7 @@
     <parent link="base_link" />
     <child link="MF_MCP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.839419951969" effort="0.2" velocity="2.4" />
+    <limit lower="0" upper="1.745329251994330" effort="0.2" velocity="2.4" />
   </joint>
   <link name="MF_IP_Link">
     <inertial>
@@ -225,8 +225,8 @@
     <parent link="MF_MCP_Link" />
     <child link="MF_IP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.379578053946" effort="0.16" velocity="2.4" />
-    <mimic joint="MF_MCP" multiplier="0.7500071163572" offset="0" />
+    <limit lower="0" upper="1.326450231515690" effort="0.16" velocity="2.4" />
+    <mimic joint="MF_MCP" multiplier="0.648" offset="0" />
   </joint>
   <link name="RF_MCP_Link">
     <inertial>
@@ -255,7 +255,7 @@
     <parent link="base_link" />
     <child link="RF_MCP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.806904468005" effort="0.2" velocity="2.4" />
+    <limit lower="0" upper="1.745329251994330" effort="0.2" velocity="2.4" />
   </joint>
   <link name="RF_IP_Link">
     <inertial>
@@ -284,8 +284,8 @@
     <parent link="RF_MCP_Link" />
     <child link="RF_IP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.412110991204" effort="0.16" velocity="2.4" />
-    <mimic joint="RF_MCP" multiplier="0.7815083842052" offset="0" />
+    <limit lower="0" upper="1.326450231515690" effort="0.16" velocity="2.4" />
+    <mimic joint="RF_MCP" multiplier="0.648" offset="0" />
   </joint>
   <link name="LF_MCP_Link">
     <inertial>
@@ -314,7 +314,7 @@
     <parent link="base_link" />
     <child link="LF_MCP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.850328259794" effort="0.2" velocity="2.4" />
+    <limit lower="0" upper="1.745329251994330" effort="0.2" velocity="2.4" />
   </joint>
   <link name="LF_IP_Link">
     <inertial>
@@ -343,7 +343,7 @@
     <parent link="LF_MCP_Link" />
     <child link="LF_IP_Link" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="1.434486112214" effort="0.16" velocity="2.4" />
-    <mimic joint="LF_MCP" multiplier="0.7752603380622" offset="0" />
+    <limit lower="0" upper="1.291543646475804" effort="0.16" velocity="2.4" />
+    <mimic joint="LF_MCP" multiplier="0.626" offset="0" />
   </joint>
 </robot>

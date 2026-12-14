@@ -313,7 +313,7 @@
     <parent link="base_link" />
     <child link="FF_MCP_AA_link" />
     <axis xyz="0 0 -1" />
-    <limit lower="-0.174532925199433" upper="0.174532925199433" effort="0.6" velocity="1.151917" />
+    <limit lower="-0.139626340159546" upper="0.139626340159546" effort="0.6" velocity="1.151917" />
   </joint>
   <link name="FF_MCP_link">
     <inertial>
